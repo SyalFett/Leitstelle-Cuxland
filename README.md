@@ -6,7 +6,9 @@ Ein Leitstellenspiel für Cuxhaven und das Umland – von der Kugelbake bis Doru
 
 ## Download
 
-**Version 1.0.0** – [Leitstelle-Cuxland.html herunterladen](https://github.com/SyalFett/Leitstelle-Cuxland/releases/latest)
+**Version 1.0.0** – [Leitstelle-Cuxland.html herunterladen](https://github.com/SyalFett/Leitstelle-Cuxland/raw/main/Leitstelle-Cuxland.html)
+
+Ältere und neue Versionen findest du unter [Releases](https://github.com/SyalFett/Leitstelle-Cuxland/releases).
 
 Oder direkt im Browser spielen: <https://syalfett.github.io/Leitstelle-Cuxland/>
 
